@@ -1,0 +1,204 @@
+body{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: blue;
+}
+.tit{
+  text-align: center;
+  font-size: 2em;
+  margin: 20px 0;
+  color: darkblue;
+}
+.galeria{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+.auto{
+  width: 200px;
+  text-align: center;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.auto img{
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+.auto button{
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+.ahref{
+  text-decoration: none;
+}
+.auto p{
+  margin-top: 10px;
+  font-weight: bold;
+  color: #555;
+}
+body{
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f4f4;
+  color: #333;
+}
+header{
+  background-color: white;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+nav ul{
+  list-style: none;
+  padding: 0;
+}
+nav ul li{
+  display: inline;
+  margin: 0 15px;
+}
+nav ul li a{
+  color: white;
+  text-decoration: none;
+}
+section{
+  padding: 40px;
+  background: white;
+  margin: 20px;
+  border-radius: 8px;
+}
+.nissan{
+  padding: 40px;
+  background: white;
+  margin: 20px;
+  border-radius: 8px;
+}
+.galeria{
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.auto{
+  width: 300px;
+  text-align: center;
+}
+footer{
+  background-color: lightgrey;
+  color: black;
+  text-align: center;
+  padding: 10px;
+}
+.color{
+  color: black;
+    font-family: fantasy;
+}
+.colorr{
+  color: black;
+  font-size: 50px;
+  font-family: fantasy;
+}
+h2{
+  padding-left: 50px;
+}
+h{
+  padding-left: -20px;
+}
+.ahref{
+}
+button{
+  border: 1px solid transparent;
+  background-color: transparent;
+  padding-left: 30px;
+}
+.tit{
+  font-family: fantasy;
+  color: black;
+
+}
+.contac{
+  font-size: 15px;
+}
+.estoes{
+  padding-left: 450px;
+  color: white;
+}
+.estoe{
+  padding-left: 350px;
+}
+.esto{
+  padding-left: 400px;
+  color: white;
+}
+.co{
+  background-color: black;
+}
+.tipovehiculos {
+    background-color: lightgrey;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+
+    /* Centrado */
+    display: block;
+    margin: 0 auto;
+}
+
+.tipovehiculos .ahref {
+    color: black;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: fantasy;
+}
+
+.tipovehiculos:hover {
+    background-color: grey;
+    transform: scale(1.05);
+}
+
+.tipovehiculos:active {
+    background-color: grey;
+    transform: scale(0.97);
+}
+
+.atencion {
+    background-color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+
+    /* Centrado */
+    display: block;
+    margin: 0 auto;
+}
+
+.atencion .ahref {
+    color: black;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    font-family: fantasy;
+}
+
+.atencion:hover {
+    background-color: grey;
+    transform: scale(1.05);
+}
+
+.atencion:active {
+    background-color: grey;
+    transform: scale(0.97);
+}
+
